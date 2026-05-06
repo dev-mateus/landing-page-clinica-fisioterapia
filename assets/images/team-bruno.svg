@@ -1,0 +1,8 @@
+<svg width="360" height="280" viewBox="0 0 360 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="280" fill="#E6F3EE"/>
+  <circle cx="180" cy="118" r="52" fill="#BEE3D4"/>
+  <path d="M106 240C106 197.144 140.744 162.4 183.6 162.4H184.4C227.256 162.4 262 197.144 262 240V280H106V240Z" fill="#2B9676"/>
+  <circle cx="180" cy="106" r="35" fill="#EFC3A4"/>
+  <path d="M145 101C145 82.22 160.22 67 179 67H181C199.78 67 215 82.22 215 101V110H145V101Z" fill="#2E4D5A"/>
+  <text x="18" y="258" fill="#2F6A55" font-family="Arial, sans-serif" font-size="18" font-weight="700">Dr. Bruno Martins</text>
+</svg>

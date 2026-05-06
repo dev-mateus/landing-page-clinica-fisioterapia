@@ -1,0 +1,23 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF7FF"/>
+      <stop offset="1" stop-color="#D8F2E5"/>
+    </linearGradient>
+    <linearGradient id="b" x1="130" y1="88" x2="930" y2="526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F6FA8"/>
+      <stop offset="1" stop-color="#58B98D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#a)"/>
+  <rect x="70" y="70" width="1060" height="490" rx="36" fill="white" stroke="#CFE1EE" stroke-width="4"/>
+
+  <rect x="120" y="120" width="540" height="390" rx="24" fill="url(#b)" opacity="0.94"/>
+  <circle cx="388" cy="258" r="74" fill="#D8F2E5"/>
+  <path d="M314 392C314 346.16 351.16 309 397 309H407C452.84 309 490 346.16 490 392V453H314V392Z" fill="#EAF7FF"/>
+
+  <text x="700" y="246" fill="#1F2D3D" font-family="Arial, sans-serif" font-size="64" font-weight="700">Clinica</text>
+  <text x="700" y="318" fill="#1F2D3D" font-family="Arial, sans-serif" font-size="64" font-weight="700">Movimento Vital</text>
+  <text x="700" y="390" fill="#2D5E84" font-family="Arial, sans-serif" font-size="34" font-weight="600">Fisioterapia Humanizada</text>
+</svg>
